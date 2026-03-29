@@ -37,8 +37,20 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="Guna.UI">
+      <HintPath>..\..\..\..\..\..\..\..\Windows\Mac_OS_setups\SIMPLE SOFTWARES\Guna_UI_Framework_Ultimate_v2.0.0.1\Guna_UI_Framework_Ultimate_v2.0.0.1\Guna.UI-Framework-Lib-master\Guna.UI WinForms\.net 4.0\Guna.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Data.v4, Version=4.0.52.0, Culture=neutral, PublicKeyToken=21d5517571b185bf" />
+    <Reference Include="Janus.Windows.CalendarCombo.v4, Version=4.0.52.0, Culture=neutral, PublicKeyToken=21d5517571b185bf" />
+    <Reference Include="Janus.Windows.Common.v4, Version=4.0.52.0, Culture=neutral, PublicKeyToken=21d5517571b185bf" />
+    <Reference Include="Janus.Windows.FilterEditor.v4, Version=4.0.52.0, Culture=neutral, PublicKeyToken=21d5517571b185bf, processorArchitecture=MSIL" />
+    <Reference Include="Janus.Windows.GridEX.v4, Version=4.0.52.0, Culture=neutral, PublicKeyToken=21d5517571b185bf, processorArchitecture=MSIL" />
+    <Reference Include="Janus.Windows.TimeLine.v4, Version=4.0.52.0, Culture=neutral, PublicKeyToken=21d5517571b185bf, processorArchitecture=MSIL" />
+    <Reference Include="Janus.Windows.UI.v4, Version=4.0.52.0, Culture=neutral, PublicKeyToken=21d5517571b185bf, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.VisualBasic" />
     <Reference Include="System" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Management" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -61,12 +73,58 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ADMIN DASHBOARD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMIN DASHBOARD.Designer.cs">
+      <DependentUpon>ADMIN DASHBOARD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Login.Designer.cs">
+      <DependentUpon>Admin Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CREATENEW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CREATENEW.Designer.cs">
+      <DependentUpon>CREATENEW.cs</DependentUpon>
+    </Compile>
+    <Compile Include="INVOICE STATEMENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="INVOICE STATEMENT.Designer.cs">
+      <DependentUpon>INVOICE STATEMENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NEW ACCOUNTS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NEW ACCOUNTS.Designer.cs">
+      <DependentUpon>NEW ACCOUNTS.cs</DependentUpon>
+    </Compile>
     <Compile Include="RadForm1.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="RadForm1.Designer.cs">
       <DependentUpon>RadForm1.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="ADMIN DASHBOARD.resx">
+      <DependentUpon>ADMIN DASHBOARD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Login.resx">
+      <DependentUpon>Admin Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CREATENEW.resx">
+      <DependentUpon>CREATENEW.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="INVOICE STATEMENT.resx">
+      <DependentUpon>INVOICE STATEMENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NEW ACCOUNTS.resx">
+      <DependentUpon>NEW ACCOUNTS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
     <EmbeddedResource Include="RadForm1.resx">
       <DependentUpon>RadForm1.cs</DependentUpon>
     </EmbeddedResource>
@@ -80,6 +138,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="app.manifest" />
     <None Include="Properties\Settings.settings">
@@ -97,6 +156,61 @@
   </ItemGroup>
   <ItemGroup>
     <!--sirinie -->
+    <None Include="Resources\Logo111 .jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\businessman_60px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\add nEW.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\add_24px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\PERSONAL60px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\contact_details_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\secured_file_128px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\add_fingerprint_60px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\TASK .png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\ADMIN PROFILE.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\view_128px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\edit_delivery_terms_60px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\delete_database_100px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\command_line_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\VOID.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\INVOICE.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\ITEM COST.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\company_128px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\COSTS.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <ProjectExtensions>
